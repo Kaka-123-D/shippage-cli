@@ -1,0 +1,44 @@
+{
+  "name": "@vantienkhai/shippage-cli",
+  "version": "0.5.0",
+  "description": "Publish HTML, Markdown, text files, static folders, and MCP previews to Shippage from AI agents or scripts.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "shippage": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "shippage",
+    "cli",
+    "publishing",
+    "html",
+    "ai",
+    "static"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "dotenv": "^17.4.2",
+    "fflate": "^0.8.3",
+    "globby": "^16.2.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}
